@@ -354,9 +354,6 @@ Locate the CAC-bastion hostname you need:
 .. |HCPRNG| replace:: hera.princeton.rdhpcs.noaa.gov
 .. |HCBRNG| replace:: hera.boulder.rdhpcs.noaa.gov
 
-.. |JCPRNG| replace:: bastion-jet.princeton.rdhpcs.noaa.gov
-.. |JCBRNG| replace:: bastion-jet.boulder.rdhpcs.noaa.gov
-
 .. |PPPRNG| replace:: bastion-analysis.princeton.rdhpcs.noaa.gov
 .. |PPBRNG| replace:: bastion-analysis.boulder.rdhpcs.noaa.gov
 
@@ -377,10 +374,6 @@ Locate the CAC-bastion hostname you need:
 | Hera              | |HCPRNG|        |
 |                   |                 |
 |                   | |HCBRNG|        |
-+-------------------+-----------------+
-| Jet               | |JCPRNG|        |
-|                   |                 |
-|                   | |JCBRNG|        |
 +-------------------+-----------------+
 | PPAN              | |PPPRNG|        |
 |                   |                 |
