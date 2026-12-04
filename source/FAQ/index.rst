@@ -936,7 +936,6 @@ Recent User-Facing Changes
 November 2026: Bastion Host Changes
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-DTNs and the new file systems for Ursa are now available for your use.
 Boulder bastions have been decommissioned. The only bastions
 currently available are Princeton and Fairmont. See :ref:`bastion_hostnames`
 for a complete list of available bastions by site.
@@ -944,7 +943,7 @@ for a complete list of available bastions by site.
 .. note::
 
   Window users must use the newer PuTTY client called "PuTTY-CAC" for
-  access.
+  CAC authentication.
 
 
 Oct 30, 2026: Apps software stack updated on Hera and Ursa
