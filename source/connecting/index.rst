@@ -366,8 +366,8 @@ Locate the CAC-bastion hostname you need:
 .. |HCPRNG| replace:: hera-cac.princeton.rdhpcs.noaa.gov
 .. |HCBRNG| replace:: hera-cac.fairmont.rdhpcs.noaa.gov
 
-.. |PPPRNG| replace:: analysis.cac.princeton.rdhpcs.noaa.gov
-.. |PPBRNG| replace:: analysis.cac.fairmont.rdhpcs.noaa.gov
+.. |PPPRNG| replace:: analysis-cac.princeton.rdhpcs.noaa.gov
+.. |PPBRNG| replace:: analysis-cac.fairmont.rdhpcs.noaa.gov
 
 .. |MCPRNG| replace:: mercury-cac.princeton.rdhpcs.noaa.gov
 .. |MCBRNG| replace:: mercury-cac.fairmont.rdhpcs.noaa.gov
