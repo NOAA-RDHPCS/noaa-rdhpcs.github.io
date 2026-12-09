@@ -360,22 +360,17 @@ Locate the CAC-bastion hostname you need:
 
 
 .. |CBHN|   replace:: **CAC bastion hostnames**
-.. |GCPRNG| replace:: gaea.cac.princeton.rdhpcs.noaa.gov
-.. |GCBRNG| replace:: gaea.cac.fairmont.rdhpcs.noaa.gov
+.. |GCPRNG| replace:: gaea-cac.princeton.rdhpcs.noaa.gov
+.. |GCBRNG| replace:: gaea-cac.fairmont.rdhpcs.noaa.gov
 
-.. |HCPRNG| replace:: hera.cac.princeton.rdhpcs.noaa.gov
-.. |HCBRNG| replace:: hera.cac.fairmont.rdhpcs.noaa.gov
+.. |HCPRNG| replace:: hera-cac.princeton.rdhpcs.noaa.gov
+.. |HCBRNG| replace:: hera-cac.fairmont.rdhpcs.noaa.gov
 
-<<<<<<< Updated upstream
-.. |PPPRNG| replace:: bastion-analysis.princeton.rdhpcs.noaa.gov
-.. |PPBRNG| replace:: bastion-analysis.boulder.rdhpcs.noaa.gov
-=======
 .. |PPPRNG| replace:: analysis.cac.princeton.rdhpcs.noaa.gov
 .. |PPBRNG| replace:: analysis.cac.fairmont.rdhpcs.noaa.gov
->>>>>>> Stashed changes
 
 .. |MCPRNG| replace:: mercury-cac.princeton.rdhpcs.noaa.gov
-.. |MCBRNG| replace:: mercury-cac.cac.fairmont.rdhpcs.noaa.gov
+.. |MCBRNG| replace:: mercury-cac.fairmont.rdhpcs.noaa.gov
 
 .. |UCPRNG| replace:: ursa-cac.princeton.rdhpcs.noaa.gov
 .. |UCBRNG| replace:: ursa-cac.fairmont.rdhpcs.noaa.gov
