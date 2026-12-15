@@ -52,12 +52,16 @@ certificate. The passphrase must include at least **three words**.
 Bastion Hostnames
 =================
 
-As of mid 2026, one type of Bastion is used for either CAC or
+A single type of Bastion is used for either CAC or
 Yubikey access.
 
 .. |MBHN|	replace:: **MFA Bastion hostnames**
 .. |GMPRNG|	replace:: gaea-mfa.princeton.rdhpcs.noaa.gov
 .. |GMFRNG|	replace:: gaea-mfa.fairmont.rdhpcs.noaa.gov
+.. |GMPRC6|	replace:: gaea-c6-mfa.princeton.rdhpcs.noaa.gov
+.. |GMFRC6|	replace:: gaea-c6-mfa.fairmont.rdhpcs.noaa.gov
+.. |GMPRC7|	replace:: gaea-c7-mfa.princeton.rdhpcs.noaa.gov
+.. |GMFRC7|	replace:: gaea-c7-mfa.fairmont.rdhpcs.noaa.gov
 
 .. |HMPRNG|	replace:: hera-mfa.princeton.rdhpcs.noaa.gov
 .. |HMFRNG|	replace:: hera-mfa.fairmont.rdhpcs.noaa.gov
@@ -79,6 +83,14 @@ Yubikey access.
 | Gaea              | |GMPRNG|                         |
 |                   |                                  |
 |                   | |GMFRNG|                         |
+|                   |                                  |
+|                   | |GMPRC6|                         |
+|                   |                                  |
+|                   | |GMFRC6|                         |
+|                   |                                  |
+|                   | |GMPRC7|                         |
+|                   |                                  |
+|                   | |GMFRC7|                         |
 +-------------------+----------------------------------+
 | Hera              | |HMPRNG|                         |
 |                   |                                  |
@@ -348,20 +360,20 @@ Locate the CAC-bastion hostname you need:
 
 
 .. |CBHN|   replace:: **CAC bastion hostnames**
-.. |GCPRNG| replace:: gaea.princeton.rdhpcs.noaa.gov
-.. |GCBRNG| replace:: gaea.boulder.rdhpcs.noaa.gov
+.. |GCPRNG| replace:: gaea-cac.princeton.rdhpcs.noaa.gov
+.. |GCBRNG| replace:: gaea-cac.fairmont.rdhpcs.noaa.gov
 
-.. |HCPRNG| replace:: hera.princeton.rdhpcs.noaa.gov
-.. |HCBRNG| replace:: hera.boulder.rdhpcs.noaa.gov
+.. |HCPRNG| replace:: hera-cac.princeton.rdhpcs.noaa.gov
+.. |HCBRNG| replace:: hera-cac.fairmont.rdhpcs.noaa.gov
 
-.. |PPPRNG| replace:: bastion-analysis.princeton.rdhpcs.noaa.gov
-.. |PPBRNG| replace:: bastion-analysis.boulder.rdhpcs.noaa.gov
+.. |PPPRNG| replace:: analysis-cac.princeton.rdhpcs.noaa.gov
+.. |PPBRNG| replace:: analysis-cac.fairmont.rdhpcs.noaa.gov
 
 .. |MCPRNG| replace:: mercury-cac.princeton.rdhpcs.noaa.gov
-.. |MCBRNG| replace:: mercury-cac.boulder.rdhpcs.noaa.gov
+.. |MCBRNG| replace:: mercury-cac.fairmont.rdhpcs.noaa.gov
 
 .. |UCPRNG| replace:: ursa-cac.princeton.rdhpcs.noaa.gov
-.. |UCBRNG| replace:: ursa-cac.boulder.rdhpcs.noaa.gov
+.. |UCBRNG| replace:: ursa-cac.fairmont.rdhpcs.noaa.gov
 
 
 +-------------------+-----------------+

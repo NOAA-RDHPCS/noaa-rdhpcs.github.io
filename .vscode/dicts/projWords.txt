@@ -189,7 +189,9 @@ globusconnectpersonal
 glopara
 glrcm
 gmeta
+GMFRC
 GMFRNG
+GMPRC
 GMPRNG
 gmtb
 gnmip
