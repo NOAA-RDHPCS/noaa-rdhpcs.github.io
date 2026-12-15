@@ -958,25 +958,6 @@ first load the following module:
 
   module load spack-apps/2026.10
 
-.. list-table::
-   :header-rows: 1
-   :stub-columns: 1
-   :align: left
-
-   * -
-     - Host Name
-     - File System
-     - Globus Endpoints
-   * - Trusted
-     - dtn-ursa.fairmont.rdhpcs.noaa.gov
-     - /scratch[34]
-     - noaardhpcs#ursa
-   * - Untrusted
-     - udtn-ursa.fairmont.rdhpcs.noaa.gov
-     - /scratch[34]/data_untrusted
-     - noaardhpcs#ursa_untrusted
-
-
 Hera
 """"
 
