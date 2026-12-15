@@ -12,7 +12,7 @@ Policies and Best Practices
 RDHPCS Super Intelligent (SI) Operations
 ========================================
 
-As `Agentic AI <https://www.nvidia.com/en-us/glossary/ai-agents/NVIDIA>`_
+As `Agentic AI <https://www.nvidia.com/en-us/glossary/ai-agents>`_
 finds valid use cases within NOAA, RDHPCS attempts to bound
 the risk associated with its use. To that end, the RDHPCS program has
 developed an `interim policy <https://docs.google.com/document/d/1PALJXUNQYjhG7xq-fVkn5xIFbixx--Kd0whLBbzcppk/edit?tab=t.0>`_
