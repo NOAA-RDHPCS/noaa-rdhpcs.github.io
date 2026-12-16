@@ -152,7 +152,7 @@ Hera and Ursa QOS
    * - long
      - 4200 (Hera)
        7296 (Ursa)
-     - 96 hours
+     - 96 hours (4 days)
      - 1
      - For non-gpu projects only. For normal priority jobs that require between
        8-16 hours
