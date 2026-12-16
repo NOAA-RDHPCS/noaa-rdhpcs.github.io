@@ -117,14 +117,14 @@ Hera and Ursa QOS
        age priority. Exceptions are stated below
    * - batch
      - 8400 (Hera)
-       14400 (Ursa)
+       | 14400 (Ursa)
      - 8 hours
      - 1
      - For non-gpu projects only. **Default QOS** for projects with an
        allocation more then Windfall-Only (RawShare=1).
    * - urgent
      - 8400 (Hera)
-       14400 (Ursa)
+       | 14400 (Ursa)
      - 8 hours
      - 2
      - For non-gpu projects only. QOS for a job that requires more urgency than
@@ -136,7 +136,7 @@ Hera and Ursa QOS
        changed to batch and users notified via stderr.
    * - debug
      - 8400 (Hera)
-       14400 (Ursa)
+       | 14400 (Ursa)
      - 30 mins
      - 1.25
      - For non-gpu projects only. Highest priority QOS, useful for debugging
@@ -151,7 +151,7 @@ Hera and Ursa QOS
        over again without having to start a new batch job.
    * - long
      - 4200 (Hera)
-       7296 (Ursa)
+       | 7296 (Ursa)
      - 96 hours (4 days)
      - 1
      - For non-gpu projects only. For normal priority jobs that require between
@@ -163,7 +163,7 @@ Hera and Ursa QOS
        this limit.
    * - windfall
      - 8400 (Hera)
-       14400 (Ursa)
+       | 14400 (Ursa)
      - 8 hours (except "service" partitions)
      - 0
      - **Lowest priority QOS**. If you have an allocation of windfall-only
