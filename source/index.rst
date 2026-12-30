@@ -80,7 +80,8 @@ Queue Policy
 .. toctree::
    :maxdepth: 2
 
-   queue_policy/policies
+   policies/index
+
 
 Software
 ========
