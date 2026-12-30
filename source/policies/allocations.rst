@@ -25,11 +25,20 @@ also responsible for managing disk quota and archive tape usage. A
 portfolio's disk quota on a system is initially based on their
 percentage of compute allocation on that System.
 
-Click to review the `On-Premises Allocation Request Form.
-<https://docs.google.com/forms/d/e/1FAIpQLSd7B3I7ON-aX1--Q2Ah4P_Abz9D3YyBrO76yxEJyN9zui4sUA/viewform?usp=sf_link>`_
+The :ref:`cloud-allocations` process is somewhat different, and is
+described in the Cloud Allocations section below.
 
-The :ref:`cloud-allocations` process is different and is described in the
-Cloud Allocations section below.
+Click to access the
+`Allocation Request Form, <https://sites.google.com/noaa.gov/rdhpcs-allocation-committee/requesting-allocations>`_
+and select **On-Prem Allocation Request**.
+Complete and submit the form. The Allocation Committee will review
+your request, and contact you if they need any additional information.
+
+.. note::
+
+  Access to this form is password protected. If you do not have access,
+  please contact your PfM or the Allocation Committee Chair.
+
 
 The Allocation Committee (AC) is appointed by
 the HPC Board to manage allocations across RDHPCS resources. The
@@ -97,9 +106,14 @@ The request needs to contain the following:
 Cloud Computing Allocations
 ---------------------------
 
-To request allocation for a new project, complete the `Cloud Computing
-Allocation form
-<https://docs.google.com/forms/d/e/1FAIpQLSfzDt2eoVoeGGzA7nnMLq5znFh7_9RxNFNRhMlSZWWWsNeYzw/viewform?usp=sf_link>`_.
+To request allocation for a new project,
+access the
+`Allocation Request Form, <https://sites.google.com/noaa.gov/rdhpcs-allocation-committee/requesting-allocations>`_
+and select **Cloud Allocation Request**.
+Complete and submit the form. The Cloud Allocation Committee will
+review your request, and contact you if they need any additional
+information.
+
 After you complete the form, create a Cloud
 help ticket to track the issue. Send email to
 rdhpcs.cloud.help@noaa.gov, using Cloud Allocation Request in the
