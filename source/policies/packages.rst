@@ -2,6 +2,9 @@
 Managing Packages in ``/contrib``
 =================================
 
+This information is only applicable to RDHPCS systems that have a
+``/contrib`` directory.
+
 Overview of ``contrib`` Packages
 --------------------------------
 

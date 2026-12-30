@@ -35,26 +35,27 @@ information and instructions.
 .. _cron_usage_policy:
 
 Cron and scrontab usage
-=======================
+-----------------------
 
-To schedule recurring jobs, :ref:`cron <cron_scron>` is provided for users. On
-most systems, cron jobs will be started on service or login nodes; therefore
-the login node usage policy applies to cron jobs.
+To schedule recurring jobs, :ref:`scron or cron <cron_scron>` are
+provided for users. On some RDHPCS, cron jobs will be started on
+service or login nodes; therefore the login node usage policy applies
+to cron jobs.
 
-However, on systems such as Gaea and PPAN, cron is no longer permitted.
-Instead, you must use :ref:`scrontab <rdhpcs_scrontab>`.
+On systems such as Gaea and PPAN, `scron` is used instead.  See
+:ref:`scrontab <rdhpcs_scrontab>`.
 
 Any process launched from cron or scrontab must be one of the following:
 
-- A call to a workflow manager for controlling recurring tasks
-- other scripts that submits or manages jobs in the batch system
-- short running (less than 2 minute) data manipulation task
+- ``cron`` only: A call to a workflow manager for controlling recurring tasks
+- Scripts that submits or manages jobs in the batch system
+- Short running (less than 2 minute) data manipulation task
 
 To ensure cron and scrontab jobs do not overload the service or login nodes,
-please consider the following:
+use the following criteria:
 
 Cron/Scrontab Dos
------------------
+~~~~~~~~~~~~~~~~~
 
 - Review your crontab/scrontab entries once a month and
   remove unneeded entries to assure efficient RDHPCS resource
@@ -69,7 +70,7 @@ Cron/Scrontab Dos
   cluster/partition for compute or long-running data manipulation tasks.
 
 Cron/Scrontab Don'ts
---------------------
+~~~~~~~~~~~~~~~~~~~~
 
 - Do not redirect the output of your cron jobs to /dev/null. This
   will make it impossible for you to be notified of problems with your

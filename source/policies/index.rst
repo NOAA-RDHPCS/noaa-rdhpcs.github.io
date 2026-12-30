@@ -14,6 +14,7 @@ Policies and Best Practices
    quotas
    file-system-usage
    file-backup
+   hsms
    packages
    queue
 

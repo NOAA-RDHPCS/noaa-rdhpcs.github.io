@@ -1,8 +1,8 @@
 
 .. _allocation:
 
-Allocations
-===========
+Compute Allocations
+===================
 
 RDHPCS System compute allocations are determined by the RDHPCS
 Allocation Committee (AC), with oversight from the NOAA HPC Board.
@@ -44,35 +44,19 @@ This document lists `committee members and PfMs.
 For information on how allocations are implemented on a System, see
 :ref:`slurm-priority-and-fairshare`.
 
-Request an Increase in Allocations
-----------------------------------
+Requesting an Increase in Allocations
+-------------------------------------
 
-There are three steps to obtain an increase in allocation:
+These are the steps to obtain an increase in allocation:
 
 #. Identify your Portfolio Manager (PfM).
 #. Request that your PfM
    complete the `On-Premises Allocation Request Form
    <https://docs.google.com/forms/d/e/1FAIpQLSd7B3I7ON-aX1--Q2Ah4P_Abz9D3YyBrO76yxEJyN9zui4sUA/viewform>`_.
 #. The PfM submits the completed request for approval.
-#. The PfM opens a Help Ticket to notify RDHPCS of the request. (To create a
-   help ticket, send email to rdhpcs.<system>.help@noaa.gov, using the actual
+#. The PfM opens a Help Ticket to notify RDHPCS of the request by sending
+   email to rdhpcs.<system>.help@noaa.gov, using the actual
    system name, with Allocation in the subject line.
-
-Adding a Project to an Allocation
----------------------------------
-
-Requests for additional project allocation are submitted by the
-PfM through OTRS or AIM. If the request involves different
-portfolios, both PfMs will need to approve and accept the transfer.
-The request should contain the following:
-
-* **FROM Project:** The project where hours will be subtracted.
-* **TO Project:** The project where hours will be added.
-* **AMOUNT:** The core hours to be moved in the transfer.
-* **TIME:** Is this a temporary or permanent transfer? If temporary,
-  please include the date when you would like this transfer to be
-  reverted.
-
 
 .. note::
 
@@ -83,6 +67,30 @@ The request should contain the following:
   increased allocations beyond the allotted portfolio amount on a
   system should be emailed to the Allocation Committee Chair, as they
   must be approved by the Allocation Committee.
+
+
+Transferring allocation hours between Projects
+----------------------------------------------
+
+This is done via a helpdesk ticket from the PfM.
+If the request involves different
+portfolios, both PfMs will need to approve and accept the transfer --
+``cc`` the other PfM on the initial helpdesk request.
+
+
+#. The PfM opens a Help Ticket to notify RDHPCS of the request by sending
+   email to rdhpcs.<system>.help@noaa.gov, using the actual
+   system name, with "Allocation Transfer" in the subject line.
+
+The request needs to contain the following:
+
+* **FROM Project:** The project where hours will be subtracted.
+* **TO Project:** The project where hours will be added.
+* **AMOUNT:** The core hours to be moved in the transfer.
+* **TIME:** Is this a temporary or permanent transfer? If temporary,
+  please include the date when you would like this transfer to be
+  reverted.
+
 
 .. _cloud-allocations:
 

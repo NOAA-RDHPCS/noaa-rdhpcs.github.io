@@ -1,31 +1,32 @@
 
-
 File System Usage Practices and Policies
 ========================================
 
-High Performance File System (HPFS - Scratch)
----------------------------------------------
+High Performance "Scratch" File System
+--------------------------------------
 
 HPFS-scratch file systems are for input and output project
 data to run current jobs, NOT long term data storage.
-Long term data storage is provided by the NESCC-HPSS
-and GFDL-DMF data archives.
+Long term data storage is provided by the NESCC HPSS HSMS
+and GFDL PPAN DMF HSMS data archives.
 HPFS-scratch file systems are designed for high performance not high
 reliability.
-They are NOT backed up, therefore there is a small risk that data could
+**Scratch filesystems are NOT backed up**, therefore there is a small
+risk that data could
 be lost without any possibility of recovery.
 HPFS-scratch on current systems include:
-* Ursa/Hera's /scratch(3,4)
-* Mercury's /collab2
-
+* Ursa/Hera: /scratch(3,4)
+* Mercury: /collab2
+* PPAN: /xtmp, /vftmp
 
 .. warning::
 
-  Data on HPFS-scratch is **NOT** backed up.
+  Data on HPFS-scratch filesystems is **NOT** backed up.
 
 1. Keep source code and critical configuration files on /home, and
-   back up critical data to the NESCC-HPSS and GFDL-DMF data archives.
-2. Data unused over 30 days is considered old and should be removed or
+   back up critical data to the NESCC HPSS HSMS and GFDL PPAN DMF
+   HSMS data archives.
+2. Data idle over 30 days is considered old and should be removed or
    moved to a different storage vehicle.
 
 .. note::
@@ -33,9 +34,8 @@ HPFS-scratch on current systems include:
   Use this google doc to assist you with `Ursa/Hera Scratch File
   Management <https://docs.google.com/document/d/1fDssUm61kyACE3l-8A8n6G2gHa_I9kW55DpFO1vpwBk/edit?usp=sharing>`_
 
-
-3. Tar up old small files (or delete them) to free up space on the SSD
-   pool and stay under your file count quota.
+3. Tar up old small files (or delete them) to free up space on the
+   storage pool and stay under your file count quota.
 4. Large files are still optimal for HPC batch job performance.
 5. Do not open with O_APPEND unless you really need it.
 6. High performance file systems such as Lustre Filesystems are
@@ -47,34 +47,35 @@ HPFS-scratch on current systems include:
 
 For more information about projects, see :doc:`Slurm </slurm/index>`
 
-
 General Parallel File System (GPFS)
 -----------------------------------
 
-Gaea's /gpfs/f5 is a general parallel
-file system which provides project directories for short term project
-data. F5 is not backed up. Users must ensure important files are
-replicated to another off-site location
+Gaea GPFS filesystems of ``/gpfs/f[567]`` are the general parallel
+file systems which provide project directories for short term project
+data. **These filesystems are not backed up**. Users must ensure important
+files are
+replicated to $HOME or an off-site location.
 
-/data_untrusted
----------------
+Data sharing via .../data_untrusted/$USER
+-----------------------------------------
 
-Every RDHPCS user is provided a user directory in the /data-untrusted
-directory on each HPFS (scratch) file system on RDHPCS systems (Ursa,
-Mercury, etc.) they have access to.
+For Mercury, Ursa, Hera, there is a "data_untrusted" directory
+available in each ``/scratch`` available to share with external
+collaborators via the "Untrusted Globus Endpoints".  The PPAN
+location is ``/collab1/data_untruster/$USER``
 
-Your "$SCRATCH/data_untrusted/$USER" directory is provided so that you
-can move data on and off of the system from any external site, and is
-for transient data only. Data should be removed from this directory as
+This "data_untrusted/$USER" directory is provided so that you
+can transfer data from the system from any external site and is
+for transient data only. Data must be removed from this directory as
 soon as it's transferred to its final destination.
 
-Your inaction to remove old data from this directory could negatively
+Your inaction to remove old data from this directory will negatively
 impact other users on the system, therefore; failure to comply with
-this policy will force us to remove your data and disable your access
-to this directory.
+this policy will force us to remove your data without notice. Continued
+infractions will result in disabling your access to this directory.
 
-HFS
----
+Home File System (HFS)
+----------------------
 
 The /home file system (HFS) is for small amounts of critical
 labor-intensive data, like source code, that need timely access. The
@@ -86,14 +87,14 @@ HFS data can be retrieved from our snapshots - please see
 
 Each RDHPCS user is given a home directory (/home/First.Last) and a
 **50GB** quota on each system (Ursa, Hera, etc.) they have an account
-on. All files owned by you in /home are counted not just files in your
-/home/First.Last directory.
+on.
 
-Usage and quota can be checked using the ``sacccount_params`` or the
-``quota`` commands.  See :doc:`/slurm/index` for details.
+Usage and quota can be checked using the ``sacccount_params``, the
+``quota`` commands, or on PPAN, the ``homeuse`` command.
+See :doc:`/slurm/index` for details on ``saccount_params``.
 
-If more quota is required, start a system help ticket with a request
-and justification.
+If additional storage space is desired, submit a helpdesk ticket to
+the appropriate system address with the request and justification.
 
 .. caution::
 
@@ -105,12 +106,12 @@ and justification.
    the HFS and has an adverse impact on all the users on the system.
 
 Long Term Data Archive Storage
---------------------------------
+------------------------------
 Long term data storage is provided by the `NESCC-HPSS <https://docs.rdhpcs.noaa.gov/data/storage.html#nescc-hpss>`_
 and `GFDL-DMF <https://docs.rdhpcs.noaa.gov/data/storage.html#gfdl-archive>`_ data archives.
 
 Data Disposition
-================
+----------------
 
 RDHPCS users' data is the responsibility of the user, the PI, and the
 Portfolio Manager. The PI or Portfolio Manager, as appropriate, can
@@ -119,7 +120,7 @@ System Management does not initiate the deletion of data belonging to
 active users or active projects, except as detailed below.
 
 HPFS (Scratch) Data
--------------------
+###################
 
 Inactive users' and closed projects' data shall be dispositioned by
 the PI or Portfolio Manager to maintain efficient usage of RDHPCS
@@ -132,8 +133,8 @@ If the PI or Portfolio Manager so directs in a help request, we will
 change ownership of active HPFS project data to another project
 member.
 
-Home File System (HFS) Data
-----------------------------
+HFS Data
+########
 
 The RDHPCS program policy is to **NOT** delete active users Home File
 System (HFS or /home) data, or to change ownership of HFS data. The
@@ -144,7 +145,7 @@ Deactivated users' HFS data may be removed and saved to the tape
 archive system in a retention pool of at least 5 years.
 
 Protecting Restricted Data
---------------------------
+##########################
 
 This describes the process to protect the RSTPROD restricted data on Hera.
 Hera uses regular Linux group based protection for restricted data.
@@ -167,4 +168,3 @@ preserve the group and the protection for those files:
 .. code-block:: shell
 
   # cp -rp $DIR $TARGET_DIR
-

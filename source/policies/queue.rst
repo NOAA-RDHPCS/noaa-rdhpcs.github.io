@@ -1,5 +1,5 @@
-Queue Policy
-============
+Batch System Queue Policy
+=========================
 
 Overview
 --------
