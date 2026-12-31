@@ -52,12 +52,16 @@ certificate. The passphrase must include at least **three words**.
 Bastion Hostnames
 =================
 
-As of mid 2026, one type of Bastion is used for either CAC or
+A single type of Bastion is used for either CAC or
 Yubikey access.
 
 .. |MBHN|	replace:: **MFA Bastion hostnames**
 .. |GMPRNG|	replace:: gaea-mfa.princeton.rdhpcs.noaa.gov
 .. |GMFRNG|	replace:: gaea-mfa.fairmont.rdhpcs.noaa.gov
+.. |GMPRC6|	replace:: gaea-c6-mfa.princeton.rdhpcs.noaa.gov
+.. |GMFRC6|	replace:: gaea-c6-mfa.fairmont.rdhpcs.noaa.gov
+.. |GMPRC7|	replace:: gaea-c7-mfa.princeton.rdhpcs.noaa.gov
+.. |GMFRC7|	replace:: gaea-c7-mfa.fairmont.rdhpcs.noaa.gov
 
 .. |HMPRNG|	replace:: hera-mfa.princeton.rdhpcs.noaa.gov
 .. |HMFRNG|	replace:: hera-mfa.fairmont.rdhpcs.noaa.gov
@@ -79,6 +83,14 @@ Yubikey access.
 | Gaea              | |GMPRNG|                         |
 |                   |                                  |
 |                   | |GMFRNG|                         |
+|                   |                                  |
+|                   | |GMPRC6|                         |
+|                   |                                  |
+|                   | |GMFRC6|                         |
+|                   |                                  |
+|                   | |GMPRC7|                         |
+|                   |                                  |
+|                   | |GMFRC7|                         |
 +-------------------+----------------------------------+
 | Hera              | |HMPRNG|                         |
 |                   |                                  |
@@ -346,69 +358,51 @@ Server or other Secure Shell server.
 
 Locate the CAC-bastion hostname you need:
 
-CAC users must connect to a CAC bastion hostname.
-YubiKey users must connect to an RSA bastion hostname.
 
 .. |CBHN|   replace:: **CAC bastion hostnames**
-.. |RBHN|   replace:: **RSA bastion hostnames**
-.. |GCPRNG| replace:: gaea.princeton.rdhpcs.noaa.gov
-.. |GCBRNG| replace:: gaea.boulder.rdhpcs.noaa.gov
-.. |GRPRNG| replace:: gaea-rsa.princeton.rdhpcs.noaa.gov
-.. |GRBRNG| replace:: gaea-rsa.boulder.rdhpcs.noaa.gov
+.. |GCPRNG| replace:: gaea-cac.princeton.rdhpcs.noaa.gov
+.. |GCBRNG| replace:: gaea-cac.fairmont.rdhpcs.noaa.gov
 
-.. |HCPRNG| replace:: hera.princeton.rdhpcs.noaa.gov
-.. |HCBRNG| replace:: hera.boulder.rdhpcs.noaa.gov
-.. |HRPRNG| replace:: hera-rsa.princeton.rdhpcs.noaa.gov
-.. |HRBRNG| replace:: hera-rsa.boulder.rdhpcs.noaa.gov
+.. |HCPRNG| replace:: hera-cac.princeton.rdhpcs.noaa.gov
+.. |HCBRNG| replace:: hera-cac.fairmont.rdhpcs.noaa.gov
 
-.. |JCPRNG| replace:: bastion-jet.princeton.rdhpcs.noaa.gov
-.. |JCBRNG| replace:: bastion-jet.boulder.rdhpcs.noaa.gov
-.. |JRPRNG| replace:: jet-rsa.princeton.rdhpcs.noaa.gov
-.. |JRBRNG| replace:: jet-rsa.boulder.rdhpcs.noaa.gov
-
-.. |PPPRNG| replace:: bastion-analysis.princeton.rdhpcs.noaa.gov
-.. |PPBRNG| replace:: bastion-analysis.boulder.rdhpcs.noaa.gov
-.. |PAPRNG| replace:: analysis-rsa.princeton.rdhpcs.noaa.gov
-.. |PBPRNG| replace:: analysis-rsa.boulder.rdhpcs.noaa.gov
+.. |PPPRNG| replace:: analysis-cac.princeton.rdhpcs.noaa.gov
+.. |PPBRNG| replace:: analysis-cac.fairmont.rdhpcs.noaa.gov
 
 .. |MCPRNG| replace:: mercury-cac.princeton.rdhpcs.noaa.gov
-.. |MCBRNG| replace:: mercury-cac.boulder.rdhpcs.noaa.gov
-.. |MRPRNG| replace:: mercury-rsa.princeton.rdhpcs.noaa.gov
-.. |MRBRNG| replace:: mercury-rsa.boulder.rdhpcs.noaa.gov
+.. |MCBRNG| replace:: mercury-cac.fairmont.rdhpcs.noaa.gov
 
 .. |UCPRNG| replace:: ursa-cac.princeton.rdhpcs.noaa.gov
-.. |UCBRNG| replace:: ursa-cac.boulder.rdhpcs.noaa.gov
-.. |URPRNG| replace:: ursa-rsa.princeton.rdhpcs.noaa.gov
-.. |URBRNG| replace:: ursa-rsa.boulder.rdhpcs.noaa.gov
+.. |UCBRNG| replace:: ursa-cac.fairmont.rdhpcs.noaa.gov
 
-+-------------------+-----------------+----------------------------------+
-| **RDHPCS system** | |CBHN|          | |RBHN|                           |
-+-------------------+-----------------+----------------------------------+
-| Gaea              | |GCPRNG|        | |GRPRNG|                         |
-|                   |                 |                                  |
-|                   | |GCBRNG|        | |GRBRNG|                         |
-+-------------------+-----------------+----------------------------------+
-| Hera              | |HCPRNG|        | |HRPRNG|                         |
-|                   |                 |                                  |
-|                   | |HCBRNG|        | |HRBRNG|                         |
-+-------------------+-----------------+----------------------------------+
-| Jet               | |JCPRNG|        | |JRPRNG|                         |
-|                   |                 |                                  |
-|                   | |JCBRNG|        | |JRBRNG|                         |
-+-------------------+-----------------+----------------------------------+
-| PPAN              | |PPPRNG|        | |PAPRNG|                         |
-|                   |                 |                                  |
-|                   | |PPBRNG|        | |PBPRNG|                         |
-+-------------------+-----------------+----------------------------------+
-| Mercury           | |MCPRNG|        | |MRPRNG|                         |
-|                   |                 |                                  |
-|                   | |MCBRNG|        | |MRBRNG|                         |
-+-------------------+-----------------+----------------------------------+
-| Ursa              | |UCPRNG|        | |URPRNG|                         |
-|                   |                 |                                  |
-|                   | |UCBRNG|        | |URBRNG|                         |
-+-------------------+-----------------+----------------------------------+
 
++-------------------+-----------------+
+| **RDHPCS system** | |CBHN|          |
++-------------------+-----------------+
+| Gaea              | |GCPRNG|        |
+|                   |                 |
+|                   | |GCBRNG|        |
++-------------------+-----------------+
+| Hera              | |HCPRNG|        |
+|                   |                 |
+|                   | |HCBRNG|        |
++-------------------+-----------------+
+| PPAN              | |PPPRNG|        |
+|                   |                 |
+|                   | |PPBRNG|        |
++-------------------+-----------------+
+| Mercury           | |MCPRNG|        |
+|                   |                 |
+|                   | |MCBRNG|        |
++-------------------+-----------------+
+| Ursa              | |UCPRNG|        |
+|                   |                 |
+|                   | |UCBRNG|        |
++-------------------+-----------------+
+
+.. note::
+
+ CAC users must authenticate using their CAC.
 
 
 The OS-specific tabs (Windows, Linux, MAC)  in the :ref:`Install Tectia`

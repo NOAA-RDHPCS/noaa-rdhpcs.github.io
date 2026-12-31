@@ -1000,10 +1000,10 @@ Fairshare Definitions
    parent, this means that all the users pull from the total RawShares of
    project1 and do not have their own individual sub-Shares. Thus all users on
    project1 have equal access to the full allocation of project1.
-:RawUsage: the amount of core-seconds the project has used. RawUsage decays
-    over time scaled linearly by the 1/2 life priority factor that is set for
-    the system, which is currently 1-days (ex. current usage 100%, 1 day old
-    usage 50%, 2 day old usage 25%, etc).
+:RawUsage: the amount of core-seconds the project has used. RawUsage
+   decays over time scaled linearly by the half-life priority factor that
+   is set for the system. The current values for half-life for
+   Gaea/Ursa/Hera are 15 days, 5 days, and 1 day respectively.
 
 Projects with a windfall allocation always have a FairShare, Normshares, and
 EffectvUsage of 0 and therefore always have the lowest priority.

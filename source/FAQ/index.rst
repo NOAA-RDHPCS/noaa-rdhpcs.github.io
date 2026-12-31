@@ -932,6 +932,7 @@ intel-oneapi-mpi module that your application needs.
 Recent User-Facing Changes
 ==========================
 
+
 November 2026: Bastion Host Changes
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
@@ -942,12 +943,8 @@ for a complete list of available bastions by site.
 Users are advised against using the -cac bastions. Instead, please
 use the -mfa bastions with updated clients.
 
-See the :ref:`Common-access` section for information access to these bastions.
-
-.. note::
-
   Window users must use the newer PuTTY client called "PuTTY-CAC" for
-  access.
+  CAC authentication.
 
 
 Oct 30, 2026: Apps software stack updated on Hera and Ursa
@@ -961,8 +958,6 @@ first load the following module:
 .. code-block:: shell
 
   module load spack-apps/2026.10
-
-Notable changes are as follows:
 
 Hera
 """"
