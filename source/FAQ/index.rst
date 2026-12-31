@@ -940,7 +940,8 @@ Boulder bastions have been decommissioned. The only bastions
 currently available are Princeton and Fairmont. See :ref:`bastion_hostnames`
 for a complete list of available bastions by site.
 
-.. note::
+Users are advised against using the -cac bastions. Instead, please
+use the -mfa bastions with updated clients.
 
   Window users must use the newer PuTTY client called "PuTTY-CAC" for
   CAC authentication.
